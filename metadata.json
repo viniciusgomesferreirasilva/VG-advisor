@@ -1,0 +1,6 @@
+{
+  "name": "VG Social Advisor",
+  "description": "Plataforma Inteligente de Crescimento Profissional e Marca Pessoal com mentor digital de IA para LinkedIn, X e GitHub.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
