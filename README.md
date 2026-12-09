@@ -1,29 +1,29 @@
 # VG Advisor
 
-Aplicação web de orientação com interface em React e TypeScript e integração de servidor com Google Gemini.
+An experimental guidance web app with a React and TypeScript interface and a server integration with Google Gemini.
 
-## Tecnologias
+## Technologies
 
-React, TypeScript, Vite, Express e Google Gemini. Confira `package.json` para a lista completa de dependências.
+React, TypeScript, Vite, Express, and Google Gemini. See `package.json` for the full dependency list.
 
-## Como executar
+## Run locally
 
-1. Instale Node.js e npm.
-2. Configure as variáveis necessárias usando `.env.example`; não envie chaves secretas ao GitHub.
-3. Execute `npm install`.
-4. Inicie em modo de desenvolvimento com `npm run dev`.
-5. Confira a configuração e o endereço local exibido no terminal.
+1. Install Node.js and npm.
+2. Configure the required environment variables using `.env.example`; never commit secrets.
+3. Run `npm install`.
+4. Start development mode with `npm run dev`.
+5. Open the local address shown in the terminal.
 
-Para compilar, use `npm run build`; para iniciar o servidor compilado, use `npm run start`.
+Build with `npm run build`; start the compiled server with `npm run start`.
 
-## Capturas de tela
+## Screenshots
 
-Adicione capturas atuais em `docs/screenshots/` depois de conferir o que pode ser divulgado.
+Add current screenshots under `docs/screenshots/` after checking that they may be shared.
 
-## Aprendizados e autoria
+## Learning and authorship
 
-O repositório serve para estudar componentes React, TypeScript e integração com um serviço de IA. Registre aqui as partes que você implementou e revisou. Não atribua a si autoria de código que não consegue explicar.
+This repository can be used to study React components, TypeScript, and integration with an AI service. Describe the parts you implemented and reviewed. Do not claim authorship of code you cannot explain.
 
-## Assistência de IA
+## AI assistance
 
-Descreva as ferramentas usadas e o tipo de ajuda recebida somente depois de conferir o histórico do projeto e o código.
+Describe the tools used and the help received after checking the project history and code.
