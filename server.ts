@@ -118,17 +118,17 @@ app.post("/api/advisor/chat", async (req, res) => {
       reply = `**Análise Estratégica do seu LinkedIn:**
 
 1. **O que está acontecendo?**
-Recrutadores de tecnologia utilizam busca booleana no LinkedIn Recruiter. Perfis genéricos com headlines como "Buscando recolocação" ou apenas "Desenvolvedor" perdem até 74% de alcance orgânico.
+Recrutadores podem usar filtros e palavras-chave para localizar perfis. Uma headline clara ajuda a comunicar a área de interesse e os conhecimentos que a pessoa realmente possui.
 
 2. **Por que isso é importante?**
-Sua headline é o único texto exibido nas buscas antes do clique. Se ela não comunicar valor imediato e stack clara, o recrutador pula para o próximo candidato.
+A headline é uma das informações que ajudam a pessoa recrutadora a entender rapidamente o foco profissional do perfil. Evite listar tecnologias que você ainda não conhece.
 
 Não recomendo essa abordagem de colocar títulos vagos como "Entusiasta de tecnologia", porque não oferece indexação por palavras-chave reais que as empresas filtram.
 
 Uma alternativa mais eficiente seria estruturar sua headline no formato: **[Cargo/Especialidade] | [Stack Principal: Ex. React, TypeScript, Node.js] | [Impacto gerado: Construindo aplicações escaláveis & soluções cloud]**.
 
 3. **Como isso impacta meu perfil?**
-Aumenta sua taxa de visualização de perfil e atração passiva por tech recruiters.
+Pode deixar o foco do perfil mais claro para quem o consulta; não garante aumento de visualizações ou contatos.
 
 4. **O que devo fazer agora? (15 min)**
 - Atualize a headline com 4 a 6 palavras-chave que aparecem nas vagas que você almeja.
@@ -140,17 +140,17 @@ Poste um aprendizado recente sobre um bug real que você solucionou em produçã
       reply = `**Diretriz Prática para o seu GitHub e Portfólio:**
 
 1. **O que está acontecendo?**
-Recrutadores e Tech Leads gastam menos de 45 segundos avaliando um GitHub. Repositórios sem README claro ou apenas com projetos de tutoriais copiados são descartados.
+Quem avalia um GitHub pode fazer uma leitura inicial rápida. READMEs claros e evidências de contribuição ajudam a entender o projeto.
 
 2. **Por que isso é importante?**
-O GitHub é a evidência irrefutável do seu código e da sua capacidade de documentação.
+O GitHub pode mostrar exemplos do código, da documentação e das decisões técnicas registradas nos projetos.
 
 Não recomendo essa abordagem de ter 20 repositórios incompletos com commits genéricos ("update" ou "fix"), porque transmite falta de acabamento e disciplina técnica.
 
 Uma alternativa mais eficiente seria fixar exatamente 3 projetos maduros no topo do seu perfil, com README contendo: GIF demonstrativo, diagrama de arquitetura, decisões técnicas tomadas, como rodar localmente e link para deploy funcional.
 
 3. **Como isso impacta meu perfil?**
-Transforma seu GitHub de mero depósito de código em uma vitrine de engenharia confiável.
+Ajuda a organizar o GitHub como uma apresentação mais clara dos projetos e do que você consegue explicar.
 
 4. **O que devo fazer agora? (30 min)**
 - Crie ou otimize o repositório especial \`[seu-usuario]/[seu-usuario]\` com README de apresentação profissional.
