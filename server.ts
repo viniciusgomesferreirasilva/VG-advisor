@@ -118,7 +118,7 @@ app.post("/api/advisor/chat", async (req, res) => {
       reply = `**Análise Estratégica do seu LinkedIn:**
 
 1. **O que está acontecendo?**
-Recrutadores de tecnologia utilizam busca booleana no LinkedIn Recruiter. Perfis genéricos com headlines como "Buscando recolocação" ou apenas "Desenvolvedor" perdem até 74% de alcance orgânico.
+Recrutadores podem utilizar filtros e palavras-chave para encontrar perfis. Headlines genéricas, sem indicar área de interesse ou conhecimentos reais, podem dificultar a compreensão do perfil.
 
 2. **Por que isso é importante?**
 Sua headline é o único texto exibido nas buscas antes do clique. Se ela não comunicar valor imediato e stack clara, o recrutador pula para o próximo candidato.
@@ -140,10 +140,10 @@ Poste um aprendizado recente sobre um bug real que você solucionou em produçã
       reply = `**Diretriz Prática para o seu GitHub e Portfólio:**
 
 1. **O que está acontecendo?**
-Recrutadores e Tech Leads gastam menos de 45 segundos avaliando um GitHub. Repositórios sem README claro ou apenas com projetos de tutoriais copiados são descartados.
+Recrutadores e pessoas técnicas podem fazer uma primeira leitura rápida do GitHub. Repositórios sem README claro ou sem evidências de contribuição tornam mais difícil avaliar o trabalho.
 
 2. **Por que isso é importante?**
-O GitHub é a evidência irrefutável do seu código e da sua capacidade de documentação.
+O GitHub pode oferecer evidências do seu código, da documentação e da forma como você organiza projetos.
 
 Não recomendo essa abordagem de ter 20 repositórios incompletos com commits genéricos ("update" ou "fix"), porque transmite falta de acabamento e disciplina técnica.
 
